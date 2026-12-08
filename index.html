@@ -22,53 +22,14 @@ permalink: /
 <script src="/app.js" defer></script>
 </head>
 <body>
-<header class="site-head"><div class="head-in"><a class="brand" href="/"><i><b></b><b></b><b></b><b></b><b></b></i>Wordle NYT</a><nav class="nav" aria-label="Main"><a href="/">Play</a><a href="/wordle-nyt-hint/">Hint</a><a href="/wordle-nyt-answer/">Answer</a><a href="/connections-hints/">Connections</a><a href="/wordle-solver/">Solver</a><a href="/wordle-nyt-archive/">Archive</a></nav></div></header>
+
 <main>
 
-<div class="wrap">
-  <section class="hero">
-    <span class="eyebrow">Puzzle #1521 &middot; December 8, 2026</span>
-    <h1>Wordle NYT: Play Today's Game, Get Hints and the Answer</h1>
-    <p class="sub">Play free Wordle right here, then use our small hints if you get stuck. The answer stays hidden until you press the button.</p>
-  </section>
-
+<section class="home">
+  <h1 class="home-title">Wordle NYT</h1>
+  <p class="home-sub">Puzzle #1521, December 8, 2026</p>
   <div id="wordle-game"><game-app></game-app></div><script>window.wordle=window.wordle||{};window.wordle.hash="e65ce0a5";document.documentElement.classList.add("nightmode");</script><script src="/wordle-main.js"></script><script>window.addEventListener("load",function(){setTimeout(function(){var a=document.querySelector("game-app");if(!a||!a.shadowRoot)return;var m=a.shadowRoot.querySelector("game-modal");if(m&&m.shadowRoot){var c=m.shadowRoot.querySelector(".close-icon");if(c)c.click();}},250);});</script>
-
-  <div class="btn-row center">
-    <a class="btn btn-primary" href="/wordle-nyt-hint/">Read today's hints</a>
-    <a class="btn btn-ghost" href="/wordle-nyt-answer/">See the answer</a>
-  </div>
-
-  <div class="panel"><div class="panel-head"><strong>Hints for today's word</strong><span class="small muted">Open one hint at a time</span></div><div class="panel-body"><div class="hint-row"><div class="hint-num">1</div><div class="hint-text"><strong>First and last letter</strong><span>The answer starts with S and ends with Y.</span></div></div><div class="hint-row"><div class="hint-num">2</div><div class="hint-text"><strong>Vowels</strong><span>It has 1 vowel in it.</span></div></div><div class="hint-row"><div class="hint-num">3</div><div class="hint-text"><strong>Repeated letters</strong><span>In this word there is no letter repeats.</span></div></div><div class="hint-row"><div class="hint-num">4</div><div class="hint-text"><strong>Letters it uses</strong><span>The five letters are K, M, O, S, Y.</span></div></div><div class="hint-row"><div class="hint-num">5</div><div class="hint-text"><strong>Meaning</strong><span>As a adjective it means filled with smoke.</span></div></div></div></div>
-
-  <h2>What is Wordle NYT?</h2>
-  <p class="lede">Wordle is a daily word puzzle from The New York Times. You get six tries to guess one hidden five letter word. After each guess the tiles change colour and tell you how close you are.</p>
-  <p>Josh Wardle made the game in 2021 as a small gift for his partner. It became a worldwide habit in a few weeks, and the New York Times bought it in 2022. Since then the rules have not changed. One word a day, six tries, and a colour grid you can share with friends without spoiling the answer.</p>
-
-  <h2>How to play in 30 seconds</h2>
-  <div class="grid">
-    <div class="mini"><h3>Green tile</h3><p>The letter is in the word and sits in the right spot.</p>
-      <div class="tiles-row" style="justify-content:flex-start;margin-top:10px"><div class="tile green">G</div><div class="tile">A</div><div class="tile">M</div><div class="tile">E</div><div class="tile">S</div></div></div>
-    <div class="mini"><h3>Yellow tile</h3><p>The letter is in the word but belongs in another spot.</p>
-      <div class="tiles-row" style="justify-content:flex-start;margin-top:10px"><div class="tile">H</div><div class="tile yellow">O</div><div class="tile">T</div><div class="tile">E</div><div class="tile">L</div></div></div>
-    <div class="mini"><h3>Gray tile</h3><p>The letter is not in the word, so leave it out next time.</p>
-      <div class="tiles-row" style="justify-content:flex-start;margin-top:10px"><div class="tile gray">C</div><div class="tile">L</div><div class="tile">I</div><div class="tile">C</div><div class="tile">K</div></div></div>
-  </div>
-  <p>Type a real five letter word and press Enter. The game accepts common English words, so names and slang are usually rejected. If a letter shows yellow, do not put it back in the same box. Move it and try again.</p>
-
-  <h2>Today's Connections puzzle</h2>
-  <p>Connections is the other puzzle people open after Wordle. You get 16 words and need four groups of four. We post free hints for it every morning, in the same plain style as our Wordle hints.</p>
-  <div class="card">
-    <div class="conn-grid"><div class="conn-card">CRANE</div><div class="conn-card">CUPID</div><div class="conn-card">CALCULATOR</div><div class="conn-card">PLATEAU</div><div class="conn-card">GRIND</div><div class="conn-card">ELEVATOR</div><div class="conn-card">STRAIN</div><div class="conn-card">FORKLIFT</div><div class="conn-card">MEASURE</div><div class="conn-card">REACH</div><div class="conn-card">SPOONERISM</div><div class="conn-card">TELEPHONE</div><div class="conn-card">ATM</div><div class="conn-card">BREW</div><div class="conn-card">STRETCH</div><div class="conn-card">POUR</div></div>
-    <div class="btn-row"><a class="btn btn-ghost" href="/connections-hints/">Open Connections hints</a></div>
-  </div>
-
-  <h2>Recent Wordle answers</h2>
-  <div class="arch-grid"><div class="arch-item"><a href="/wordle-nyt-archive/2026-12-07/">DIODE</a><span>Dec 7</span></div><div class="arch-item"><a href="/wordle-nyt-archive/2026-12-06/">RALLY</a><span>Dec 6</span></div><div class="arch-item"><a href="/wordle-nyt-archive/2026-12-05/">CRESS</a><span>Dec 5</span></div><div class="arch-item"><a href="/wordle-nyt-archive/2026-12-04/">FIGHT</a><span>Dec 4</span></div><div class="arch-item"><a href="/wordle-nyt-archive/2026-12-03/">RADAR</a><span>Dec 3</span></div><div class="arch-item"><a href="/wordle-nyt-archive/2026-12-02/">DORKY</a><span>Dec 2</span></div><div class="arch-item"><a href="/wordle-nyt-archive/2026-12-01/">SAUCE</a><span>Dec 1</span></div><div class="arch-item"><a href="/wordle-nyt-archive/2026-11-30/">WORTH</a><span>Nov 30</span></div></div>
-  <p><a href="/wordle-nyt-archive/">See all recent answers in the archive</a></p>
-
-  <h2>Wordle NYT questions</h2><details><summary>Is this the official Wordle game?</summary><p>No. The game here is a free copy of the same rules, and it gives you unlimited rounds. The official daily puzzle is on the New York Times website.</p></details><details><summary>Is today's answer the same as the New York Times word?</summary><p>Yes. Our hint and answer pages follow the official Wordle word for today's date. The page is rebuilt every morning after the new puzzle goes live.</p></details><details><summary>Can I play more than one round?</summary><p>Yes. The practice game gives you a new random word every round, so you can keep playing after you finish the daily puzzle.</p></details><details><summary>Do your hints spoil the answer?</summary><p>No. Hints only tell you letters, vowels and a short meaning. The full answer is always behind a button.</p></details><details><summary>What is a good starting word?</summary><p>Words with common letters work best, like SLATE, CRANE or AUDIO. They test the letters that show up most often in English words.</p></details><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this the official Wordle game?", "acceptedAnswer": {"@type": "Answer", "text": "No. The game here is a free copy of the same rules, and it gives you unlimited rounds. The official daily puzzle is on the New York Times website."}}, {"@type": "Question", "name": "Is today's answer the same as the New York Times word?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our hint and answer pages follow the official Wordle word for today's date. The page is rebuilt every morning after the new puzzle goes live."}}, {"@type": "Question", "name": "Can I play more than one round?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The practice game gives you a new random word every round, so you can keep playing after you finish the daily puzzle."}}, {"@type": "Question", "name": "Do your hints spoil the answer?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hints only tell you letters, vowels and a short meaning. The full answer is always behind a button."}}, {"@type": "Question", "name": "What is a good starting word?", "acceptedAnswer": {"@type": "Answer", "text": "Words with common letters work best, like SLATE, CRANE or AUDIO. They test the letters that show up most often in English words."}}]}</script>
-</div>
+</section>
 </main>
 <footer class="site-foot"><div class="foot-in"><div><div class="tagline">Wordle NYT</div>Daily hints, answers and a free practice game for the New York Times Wordle. We are an independent fan site and not connected to The New York Times.</div><div class="foot-links"><a href="/">Play</a><a href="/wordle-nyt-hint/">Hint</a><a href="/wordle-nyt-answer/">Answer</a><a href="/connections-hints/">Connections</a><a href="/wordle-nyt-archive/">Archive</a><a href="/how-to-play/">How to play</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></div></div></footer>
 </body>

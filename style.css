@@ -173,3 +173,14 @@ details p{margin:12px 0 0;color:var(--muted)}
   .tile{width:44px;height:44px;font-size:20px}
   .solver-cell{width:48px;height:48px;font-size:19px}
 }
+
+/* home: game only */
+.home{width:100%;padding:10px 0 0}
+.home{padding-top:18px}
+.home-title{margin:0;text-align:center;font-size:34px;letter-spacing:.06em;text-transform:uppercase;color:#9a9c9e;font-family:var(--sans);font-weight:700}
+.home-sub{margin:2px 0 8px;text-align:center;color:#6a6c6e;font-size:13px}
+.home #wordle-game{max-width:none;width:100%;height:calc(100vh - 210px);min-height:620px;margin:0;border:0;border-radius:0;background:#121213}
+@media (max-width:600px){
+  .home-title{font-size:22px}
+  .home #wordle-game{height:auto;min-height:620px}
+}
