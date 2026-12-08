@@ -1,0 +1,64 @@
+---
+permalink: /wordle-solver/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordle Solver: Find Every Word That Fits Your Clues</title>
+<meta name="description" content="Free Wordle solver. Add your green, yellow and gray letters and see every five letter word that fits your clues.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://nytwordlegame.github.io/wordle-solver/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wordle NYT">
+<meta property="og:title" content="Wordle Solver: Find Every Word That Fits Your Clues">
+<meta property="og:description" content="Free Wordle solver. Add your green, yellow and gray letters and see every five letter word that fits your clues.">
+<meta property="og:url" content="https://nytwordlegame.github.io/wordle-solver/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#121213">
+<link rel="icon" href="/favicon.png" sizes="32x32">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+<script src="/solver-words.js" defer></script><script src="/solver.js" defer></script></head>
+<body>
+<header class="site-head"><div class="head-in"><a class="brand" href="/"><i><b></b><b></b><b></b><b></b><b></b></i>Wordle NYT</a><nav class="nav" aria-label="Main"><a href="/">Play</a><a href="/wordle-nyt-hint/">Hint</a><a href="/wordle-nyt-answer/">Answer</a><a href="/connections-hints/">Connections</a><a href="/wordle-solver/" aria-current="page">Solver</a><a href="/wordle-nyt-archive/">Archive</a></nav></div></header>
+<main>
+
+<div class="narrow">
+  <p class="crumb"><a href="/">Play</a> / Wordle solver</p>
+  <section class="hero" style="padding-top:16px">
+    <h1>Wordle Solver: Find the Word From Your Clues</h1>
+    <p class="sub">Type the letters you know, mark their colours, and we will show every five letter word that fits.</p>
+  </section>
+
+  <div class="card">
+    <div class="solver-row"><input class="solver-cell" maxlength="1" data-state="gray" aria-label="Letter 1"><input class="solver-cell" maxlength="1" data-state="gray" aria-label="Letter 2"><input class="solver-cell" maxlength="1" data-state="gray" aria-label="Letter 3"><input class="solver-cell" maxlength="1" data-state="gray" aria-label="Letter 4"><input class="solver-cell" maxlength="1" data-state="gray" aria-label="Letter 5"></div>
+    <p class="small muted" style="text-align:center">Click a box to type a letter. Right click it to change its colour.</p>
+    <div class="state-btns">
+      <button data-state="green" class="active">Green for all</button>
+      <button data-state="yellow">Yellow for all</button>
+      <button data-state="gray">Gray for all</button>
+    </div>
+    <label class="small muted" for="solver-banned">Letters that are not in the word</label>
+    <input id="solver-banned" class="solver-cell" style="width:100%;height:48px;text-align:left;padding:0 14px;font-size:17px" placeholder="for example qxz">
+    <div class="btn-row"><button class="btn btn-primary" id="solver-run">Find words</button>
+      <button class="btn btn-ghost" id="solver-clear">Clear</button></div>
+    <p id="solver-count" class="small muted" style="margin:14px 0 0">All words loaded.</p>
+    <div class="words-out" id="solver-out"></div>
+  </div>
+
+  <h2>How to use the solver</h2>
+  <ol>
+    <li>Put a letter in the box where it sits in your guess.</li>
+    <li>Click the box again or right click to set green, yellow or gray.</li>
+    <li>Add any letters you have ruled out in the field below.</li>
+    <li>Press Find words. Every word that fits your clues shows up.</li>
+  </ol>
+  <p>This tool only checks the clues you give it. It does not know today's answer, so it works for practice rounds and for the daily puzzle alike.</p>
+  <div class="btn-row"><a class="btn btn-ghost" href="/wordle-nyt-hint/">Today's hint</a><a class="btn btn-ghost" href="/">Play Wordle</a></div>
+</div>
+</main>
+<footer class="site-foot"><div class="foot-in"><div><div class="tagline">Wordle NYT</div>Daily hints, answers and a free practice game for the New York Times Wordle. We are an independent fan site and not connected to The New York Times.</div><div class="foot-links"><a href="/">Play</a><a href="/wordle-nyt-hint/">Hint</a><a href="/wordle-nyt-answer/">Answer</a><a href="/connections-hints/">Connections</a><a href="/wordle-nyt-archive/">Archive</a><a href="/how-to-play/">How to play</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></div></div></footer>
+</body>
+</html>
