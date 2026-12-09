@@ -1,0 +1,36 @@
+# Wordle NYT
+
+> Free Wordle NYT practice game with daily hints, the answer behind a click, Connections hints,
+> Strands and Spelling Bee hints, word lists and simple guides. New hints go up every day.
+
+## Main pages
+- https://nytwordlegame.github.io/
+- https://nytwordlegame.github.io/wordle-nyt-hint/
+- https://nytwordlegame.github.io/wordle-nyt-answer/
+- https://nytwordlegame.github.io/connections-hints/
+- https://nytwordlegame.github.io/wordle-unlimited/
+- https://nytwordlegame.github.io/wordle-solver/
+- https://nytwordlegame.github.io/wordle-nyt-archive/
+- https://nytwordlegame.github.io/how-to-play/
+- https://nytwordlegame.github.io/about/
+- https://nytwordlegame.github.io/contact/
+- https://nytwordlegame.github.io/privacy/
+- https://nytwordlegame.github.io/strands-hints/
+- https://nytwordlegame.github.io/strands-answer/
+- https://nytwordlegame.github.io/spelling-bee-hints/
+- https://nytwordlegame.github.io/spelling-bee-answer/
+- https://nytwordlegame.github.io/wordle-unlimited/
+- https://nytwordlegame.github.io/nyt-games/
+- https://nytwordlegame.github.io/5-letter-words/
+- https://nytwordlegame.github.io/best-starting-words/
+- https://nytwordlegame.github.io/wordle-tips/
+
+## Daily pages
+- Today's Wordle hint: https://nytwordlegame.github.io/wordle-hint/2026-12-09/
+- Today's Wordle answer: https://nytwordlegame.github.io/wordle-nyt-answer/
+- Today's Connections hint: https://nytwordlegame.github.io/connections-hint/2026-12-09/
+
+## Notes
+- The game on the home page is a practice board. It does not change the official NYT puzzle.
+- Answers are published after the New York midnight release.
+- Every page is free, no login and no download.
