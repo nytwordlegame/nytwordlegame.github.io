@@ -184,3 +184,17 @@ details p{margin:12px 0 0;color:var(--muted)}
   .home-title{font-size:22px}
   .home #wordle-game{height:auto;min-height:620px}
 }
+
+/* strands and spelling bee */
+.hint-list{display:grid;gap:10px;margin:18px 0}
+.hint-list>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.hint-list b{display:block;color:#cfd1d3;font-size:15px;margin-bottom:4px}
+.hint-list p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+.sb-board{display:inline-block;margin:16px auto;padding:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.sb-row{display:flex;justify-content:center;gap:6px;margin:3px 0}
+.sb-row span{width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:#272729;color:#e7e8e9;font-weight:700;font-size:18px}
+.bee-letters{display:flex;justify-content:center;gap:8px;margin:18px 0}
+.bee-letters span{width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#272729;color:#e7e8e9;font-weight:700;font-size:20px}
+.bee-letters span.center{background:var(--yellow);color:#121213}
+.big-list{font-size:20px;letter-spacing:.06em;color:#e7e8e9}
+@media (max-width:600px){.sb-row span{width:32px;height:32px;font-size:15px}.bee-letters span{width:40px;height:40px;font-size:17px}}
